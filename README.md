@@ -162,7 +162,7 @@ Install dependencies:
 npm install
 ```
 
-Create a `.env` file:
+Create a `.env` file :
 
 ```env
 PORT=5000
